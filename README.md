@@ -1,180 +1,131 @@
-<!-- ============ HEADER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:A855F7&height=220&section=header&text=Kunal%20Bhoi&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=UI%2FUX%20Designer%20%E2%80%A2%20Product%20Designer&descSize=20&descAlignY=58" alt="Kunal Bhoi — UI/UX Designer" width="100%"/>
-</p>
+<!-- Header banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CFF,50:12B5E8,100:FF5C9E&height=200&section=header&text=Kunal%20Bhoi&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=UI%2FUX%20%26%20Product%20Designer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Kunal Bhoi, UI/UX and Product Designer"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kunalbhoi33">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=6366F1&center=true&vCenter=true&width=640&lines=Designing+intuitive+web+%26+mobile+experiences;Turning+real+user+problems+into+clean+interfaces;Building+scalable+design+systems+in+Figma;Exploring+AI+UX+%26+human%E2%80%93AI+interaction" alt="Typing intro"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kunalbhoi33"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.behance.net/YOUR-BEHANCE-USERNAME"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
-  <a href="mailto:kunalbhoi33@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Based%20in-Pune%2C%20India-A855F7?style=for-the-badge" alt="Based in Pune, India"/>
-</p>
+<img src="assets/kunal-avatar.png" width="180" alt="Kunal Bhoi"/>
 
----
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=24&duration=3000&pause=900&color=6C5CFF&center=true&vCenter=true&width=520&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Kunal;UI%2FUX+Designer;Product+Designer;Mobile+App+Designer;Design+Systems+Builder" alt="Typing intro"/>
+</a>
 
-## 👋 Hey, I'm Kunal
+**I design mobile apps, dashboards and websites that turn complex, multi-step tasks into simple journeys people enjoy.**
 
-I'm a **UI/UX & Product Designer** who believes good design is invisible — it just *works*.
-I design intuitive **web apps, mobile apps and operational dashboards**, grounded in user research and polished through rapid prototyping and testing.
+📍 Pune, India &nbsp;·&nbsp; 💼 UI/UX Designer at **Assimilate Technologies** &nbsp;·&nbsp; 🟢 Open to opportunities
 
-With a **B.Tech in Computer Science**, I speak both *design* and *dev* — which means smoother handoffs, realistic specs, and interfaces that actually ship the way they were designed.
+<br/>
 
-```yaml
-role:        UI/UX Designer @ Assimilate Technologies
-focus:       Web & mobile products, dashboards, design systems
-superpower:  Bridging design and engineering (HTML · CSS · JS)
-exploring:   Generative AI UX, conversational UI, human–AI interaction
-languages:   English · Hindi · Marathi
-```
+<a href="https://kunalbhoi33.github.io"><img src="https://img.shields.io/badge/Portfolio-6C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.behance.net/KunalBhoi33"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+<a href="https://www.linkedin.com/in/kunalbhoi33/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:kunalbhoi33@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://drive.google.com/file/d/1h2YY-4ICU4naTpXqFVspBCs72Kap3hxR/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-FF5C9E?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download resume"/></a>
+
+</div>
 
 ---
 
-## 🧭 How I Design
+## 🙋‍♂️ About me
 
-<p align="center">
-  <b>🔍 Research</b> &nbsp;→&nbsp; <b>🗺️ User Flows</b> &nbsp;→&nbsp; <b>✏️ Wireframes</b> &nbsp;→&nbsp; <b>🎨 UI & Prototype</b> &nbsp;→&nbsp; <b>🧪 Usability Test</b> &nbsp;→&nbsp; <b>🚀 Handoff</b>
-</p>
+I'm a **Computer Science engineer who fell in love with design**. That mix shapes how I work: I start with the problem, map every flow before drawing a screen, and build reusable components so products stay consistent as they grow.
 
-| Discover | Define & Design | Deliver |
-|:--|:--|:--|
-| User research, interviews, competitive analysis | User flows, information architecture, wireframing | High-fidelity UI, interactive prototypes |
-| Understanding real workflows & pain points | Visual hierarchy, typography, color theory | Design systems, specs & developer handoff |
+- 🎨 Currently designing **Relife**, a waste management platform for the GCC region
+- 🤖 Exploring **AI product design**: conversational UI and human-AI interaction
+- 🧩 Building scalable **design systems** in Figma
+- 💬 I speak English, Hindi and Marathi
+- ✨ My belief: *good design is invisible*
+
+---
+
+## 🎯 Featured work
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://www.behance.net/KunalBhoi33"><img src="assets/relife-cover.png" alt="Relife project cover"/></a>
+      <h3>Relife</h3>
+      <sub>Mobile app + operations platform · 🚧 In progress</sub>
+      <p>Waste collection ecosystem for the GCC. Full customer booking journey, plus the <b>BinOps</b> and <b>Fleet Management</b> apps for operations teams.</p>
+      <a href="https://www.behance.net/KunalBhoi33"><b>View case study ↗</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.behance.net/KunalBhoi33"><img src="assets/garnet-cover.png" alt="Garnet project cover"/></a>
+      <h3>Garnet</h3>
+      <sub>Cyber security mobile app</sub>
+      <p>A calm, user-centred security app built on usability, accessibility and a clear information hierarchy.</p>
+      <a href="https://www.behance.net/KunalBhoi33"><b>View case study ↗</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.behance.net/KunalBhoi33"><img src="assets/assimilate-cover.png" alt="Assimilate website cover"/></a>
+      <h3>Assimilate</h3>
+      <sub>Company website redesign</sub>
+      <p>A responsive redesign with modern layouts, built-in accessibility and refined user flows that strengthen the brand.</p>
+      <a href="https://www.behance.net/KunalBhoi33"><b>View case study ↗</b></a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://www.behance.net/KunalBhoi33"><img src="https://img.shields.io/badge/See_all_projects_on_Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="See all projects on Behance"/></a>
+</div>
 
 ---
 
 ## 🛠️ Toolkit
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd,html,css,js&perline=7" alt="Figma, Photoshop, Illustrator, XD, HTML, CSS, JavaScript"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FigJam-A259FF?style=flat-square&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Adobe%20XD-FF61F6?style=flat-square&logo=adobexd&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-</p>
+**Design tools & code**
 
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <b>🧩 UX & Product</b><br/><br/>
-      User Research<br/>User Flows<br/>Wireframing<br/>Prototyping<br/>Usability Testing<br/>Interaction Design<br/>Design Systems
-    </td>
-    <td valign="top" width="33%">
-      <b>🎨 UI & Visual</b><br/><br/>
-      Responsive Web Design<br/>Mobile App Design<br/>Dashboard Design<br/>Auto Layout<br/>Visual Hierarchy<br/>Typography<br/>Color Theory
-    </td>
-    <td valign="top" width="33%">
-      <b>🤖 AI Product Design</b><br/><br/>
-      GenAI & LLM Fundamentals<br/>Conversational UI<br/>AI UX Patterns<br/>Human–AI Interaction
-    </td>
-  </tr>
-</table>
+<img src="https://skillicons.dev/icons?i=figma,xd,ps,ai,html,css,js&perline=7" alt="Figma, Adobe XD, Photoshop, Illustrator, HTML, CSS, JavaScript"/>
+
+</div>
+
+| ✦ UX & Product | ◐ UI & Visual | ✺ AI Product Design |
+| :-- | :-- | :-- |
+| User research | Responsive web | Generative AI |
+| User flows | Mobile apps | Conversational UI |
+| Wireframing | Dashboards | AI UX patterns |
+| Prototyping | Auto layout | Human-AI interaction |
+| Usability testing | Visual hierarchy | |
+| Design systems | Typography & color | |
 
 ---
 
-## 🚀 Featured Work
+## 🔄 How I work
 
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <h3>♻️ Relife</h3>
-      <sub><b>Waste Management Platform · GCC Region</b></sub>
-      <p>A multi-app waste collection ecosystem. Designing operational apps including <b>BinOps</b> and <b>Fleet Management</b> — clear, task-focused interfaces for collection and fleet workflows.</p>
-      <img src="https://img.shields.io/badge/Status-In%20Progress-A855F7?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Multi--App-Ops%20Platform-6366F1?style=flat-square"/>
-    </td>
-    <td valign="top" width="33%">
-      <h3>📱 Garnet</h3>
-      <sub><b>Mobile App</b></sub>
-      <p>User-centric mobile experience built around usability, accessibility and visual clarity — improved user journeys through structured layouts and clear information hierarchy.</p>
-      <img src="https://img.shields.io/badge/Mobile-UX%20%2F%20UI-6366F1?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Accessibility-First-22C55E?style=flat-square"/>
-    </td>
-    <td valign="top" width="33%">
-      <h3>🌐 Assimilate</h3>
-      <sub><b>Company Website Redesign</b></sub>
-      <p>Redesigned the official company website with modern layouts, accessibility and responsive design — enhancing user flows and visuals to strengthen brand presence.</p>
-      <img src="https://img.shields.io/badge/Web-Redesign-6366F1?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Responsive-Design-0EA5E9?style=flat-square"/>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://www.behance.net/YOUR-BEHANCE-USERNAME">
-    <img src="https://img.shields.io/badge/👉%20View%20full%20case%20studies%20on%20Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="View case studies on Behance"/>
-  </a>
-</p>
+```
+Research  →  User flows  →  Wireframes  →  UI & prototype  →  Usability testing  →  Handoff
+```
 
 ---
 
 ## 💼 Experience
 
-```text
-●  Jan 2026 — Present    UI/UX Designer · Assimilate Technologies Pvt Ltd
-│                        Designing user-friendly interfaces for real-world products,
-│                        including the Relife platform, Garnet app & company website.
-│
-●  Jan 2025 — Jan 2026   UI/UX Designer · Sazinga Digital Services Pvt Ltd
-                         Crafted responsive layouts and dynamic features using
-                         Figma, Photoshop & Illustrator.
-```
+| When | Role | Company |
+| :-- | :-- | :-- |
+| **Jan 2026 – Present** | UI/UX Designer | Assimilate Technologies Pvt Ltd |
+| Jan 2025 – Jan 2026 | UI/UX Designer | Sazinga Digital Services Pvt Ltd |
+
+## 🎓 Education
+
+| When | Qualification | Institution |
+| :-- | :-- | :-- |
+| 2024 | UI/UX Design Certification | Designboat UI/UX School, Pune |
+| — | UI/UX Design Course | Simplilearn |
+| 2019 – 2023 | B.Tech, Computer Science & Engineering (CGPA 8.5) | Dr. Babasaheb Ambedkar Technological University |
 
 ---
 
-## 🎓 Education & Certifications
+<div align="center">
 
-| | Program | Institution | Year |
-|:--:|:--|:--|:--:|
-| 🎨 | UI/UX Design Certification | Designboat UI/UX School, Pune | 2024 |
-| 📜 | Design of UI/UX | Simplilearn | — |
-| 💻 | B.Tech, Computer Science & Engineering · **CGPA 8.5/10** | Dr. Babasaheb Ambedkar Technological University | 2023 |
+### 🤝 Let's build something people love
 
----
+I'm open to full-time roles and freelance projects.<br/>
+📫 **[kunalbhoi33@gmail.com](mailto:kunalbhoi33@gmail.com)**
 
-## ⚡ Right Now
+<img src="https://komarev.com/ghpvc/?username=kunalbhoi33&color=6C5CFF&style=flat-square&label=Profile+views" alt="Profile views"/>
 
-- 🔭 Designing operational apps for a **multi-app waste management platform** in the GCC region
-- 🌱 Going deeper into **AI UX patterns** and **conversational interfaces**
-- 💬 Ask me about **design systems, dashboards and mobile UX**
-- 🤝 Open to **collaborations, freelance projects and design conversations**
+</div>
 
----
-
-<p align="center">
-  <b>Let's build something people love to use.</b><br/><br/>
-  <a href="https://www.linkedin.com/in/kunalbhoi33">LinkedIn</a> •
-  <a href="https://www.behance.net/YOUR-BEHANCE-USERNAME">Behance</a> •
-  <a href="mailto:kunalbhoi33@gmail.com">kunalbhoi33@gmail.com</a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:6366F1&height=120&section=footer" width="100%"/>
-</p>
-
-<!--
-**kunalbhoi33/kunalbhoi33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5C9E,50:12B5E8,100:6C5CFF&height=120&section=footer" width="100%" alt=""/>
